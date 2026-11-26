@@ -116,9 +116,6 @@ docs/                 PM-DOC.md, screenshots/
 
 ## Learning
 
-> *Team note: these points come from the PM-Doc, the code and the commit history. Each of us should
-> be able to explain them in our own words.*
-
 - **What we learned.** Writing a PM-Doc with numbered **acceptance criteria** before coding made
   "done" measurable. Each AC-number now maps to an automated check in `scripts/e2e.mjs`. We also
   learned how a Manifest V3 extension is structured: a page, a service worker and the minimum permissions.
