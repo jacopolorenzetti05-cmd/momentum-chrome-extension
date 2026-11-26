@@ -1,3 +1,18 @@
+# Dependencies
 node_modules/
+package-lock.json
+
+# Packaged builds (Chrome Web Store zips, .crx and its private signing key)
 *.zip
+*.crx
+*.pem
+
+# Secrets (none are needed, but never commit them if added later)
+.env
+.env.*
+
+# OS, editors, logs
 .DS_Store
+.vscode/
+.idea/
+*.log
